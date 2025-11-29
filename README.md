@@ -1,0 +1,2 @@
+# 2023240060_Dzikri-Abdilah_BelajarLayoutVertical
+Belajar layout vertical
